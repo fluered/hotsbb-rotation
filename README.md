@@ -4,8 +4,7 @@ A next-cast icon for World of Warcraft. It follows SimulationCraft's priority li
 lets an addon see enough to be sure, and Blizzard's Assisted Combat suggestion where it does not.
 One addon for every spec it supports; it switches when you change spec.
 
-**Specs:** Arms, Fury and Protection Warrior · Beast Mastery and Survival Hunter · Havoc Demon Hunter ·
-Subtlety Rogue · Windwalker Monk · Augmentation Evoker
+**Specs:** Arms, Fury and Protection Warrior · Beast Mastery, Survival and Marksmanship Hunter
 
 ## Install
 
